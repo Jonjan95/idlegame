@@ -24,4 +24,3 @@ yarn-error.log*
 
 # Claude / AI tooling
 .claude/
-CLAUDE.md
